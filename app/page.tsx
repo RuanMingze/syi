@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import AOS from "aos";
 import "aos/dist/aos.css";
-const releasesUrl = "https://github.com/RuanMingze/Sylphplay/releases";
+const releasesUrl = "https://github.com/Ruanftrix/Sylphplay/releases";
 function Arrow() {
   return <span aria-hidden="true">↗</span>;
 }
@@ -661,7 +661,7 @@ export default function Page() {
               </p>
             </a>
             <a
-              href="https://github.com/RuanMingze/Sylphplay/issues"
+              href="https://github.com/Ruanftrix/Sylphplay/issues"
               target="_blank"
               rel="noreferrer"
               className="group rounded-[1.5rem] border border-black/10 bg-white p-6 transition-transform hover:-translate-y-1"
@@ -719,7 +719,7 @@ export default function Page() {
               Releases ↗
             </a>
             <a
-              href="https://github.com/RuanMingze/Sylphplay/wiki"
+              href="https://github.com/Ruanftrix/Sylphplay/wiki"
               target="_blank"
               rel="noreferrer"
               className="rounded-full bg-white/10 px-5 py-2.5 font-medium text-white transition-colors hover:bg-white hover:text-[#191919]"
