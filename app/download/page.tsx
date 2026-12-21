@@ -6,7 +6,7 @@ import Link from "next/link";
 const RELEASES_URL = "https://github.com/Ruanftrix/Sylphplay/releases";
 
 const GH = (path: string) =>
-  `https://gh-proxy.com/https://github.com/Ruanftrix/Sylphplay/releases/download/v1.2.1/${path}`;
+  `https://gh-proxy.com/https://github.com/Ruanftrix/Sylphplay/releases/download/v1.2.2/${path}`;
 
 type Build = { label: string; url: string; suffix?: string };
 type Platform = {
@@ -27,13 +27,13 @@ const platforms: Platform[] = [
     badge: "推荐",
     main: {
       label: "Windows x64 · Setup.exe",
-      url: GH("Sylphplay-1.2.1-Windows-x64-Setup.exe"),
+      url: GH("Sylphplay-1.2.2-Windows-x64-Setup.exe"),
       suffix: ".exe · 117 MB",
     },
     extras: [
       {
         label: "Windows 32 位（ia32）",
-        url: GH("Sylphplay-1.2.1-Windows-ia32-Setup.exe"),
+        url: GH("Sylphplay-1.2.2-Windows-ia32-Setup.exe"),
         suffix: ".exe · 89 MB",
       },
     ],
@@ -47,13 +47,13 @@ const platforms: Platform[] = [
     badge: "Apple Silicon",
     main: {
       label: "macOS arm64（M 系列）· .dmg",
-      url: GH("Sylphplay-1.2.1-macOS-arm64-Setup.dmg"),
+      url: GH("Sylphplay-1.2.2-macOS-arm64-Setup.dmg"),
       suffix: ".dmg · 114 MB",
     },
     extras: [
       {
         label: "macOS x64（Intel）· .dmg",
-        url: GH("Sylphplay-1.2.1-macOS-x64-Setup.dmg"),
+        url: GH("Sylphplay-1.2.2-macOS-x64-Setup.dmg"),
         suffix: ".dmg · 118 MB",
       },
     ],
@@ -65,18 +65,18 @@ const platforms: Platform[] = [
     badge: "任选其一",
     main: {
       label: "AppImage · 通用",
-      url: GH("Sylphplay-1.2.1-Linux-x86_64-linux.AppImage"),
+      url: GH("Sylphplay-1.2.2-Linux-x86_64-linux.AppImage"),
       suffix: ".AppImage · 131 MB",
     },
     extras: [
       {
         label: "deb · Debian / Ubuntu",
-        url: GH("Sylphplay-1.2.1-Linux-amd64-linux.deb"),
+        url: GH("Sylphplay-1.2.2-Linux-amd64-linux.deb"),
         suffix: ".deb · 92 MB",
       },
       {
         label: "rpm · Fedora / RHEL / openSUSE",
-        url: GH("Sylphplay-1.2.1-Linux-x86_64-linux.rpm"),
+        url: GH("Sylphplay-1.2.2-Linux-x86_64-linux.rpm"),
         suffix: ".rpm · 93 MB",
       },
     ],
@@ -87,7 +87,7 @@ const platforms: Platform[] = [
     subtitle: "Android 8.0+",
     main: {
       label: "Android APK",
-      url: GH("Sylphplay-1.2.1-Android.apk"),
+      url: GH("Sylphplay-1.2.2-Android.apk"),
       suffix: ".apk · 64 MB",
     },
   },
@@ -98,7 +98,7 @@ const platforms: Platform[] = [
     badge: "未签名",
     main: {
       label: "iOS IPA",
-      url: GH("Sylphplay-1.2.1-iOS.ipa"),
+      url: GH("Sylphplay-1.2.2-iOS.ipa"),
       suffix: ".ipa · 11 MB",
     },
     note:
@@ -245,7 +245,7 @@ const ordered = [...platforms].sort((a, b) => {
             下载 <span className="text-[#ef5f18]">Sylphplay</span>
           </h1>
           <p className="mt-3 max-w-2xl text-[#6c6964]">
-            最新版本 v1.2.1，跨平台多媒体播放器。所有构建产物均通过 GitHub Actions
+            最新版本 v1.2.2，跨平台多媒体播放器。所有构建产物均通过 GitHub Actions
             自动打包，签名 / 未签名状态已在下方标注。
           </p>
           <p className="mt-2 text-xs text-[#8d8982]">
